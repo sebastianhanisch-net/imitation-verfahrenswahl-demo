@@ -135,7 +135,10 @@ def test_gegenprobe_stimmt_mit_stuecken_3_und_4(g):
     assert ev.verdict_gegenprobe(zeilen)[0] == "success"
     # dieselbe Menge steht in der Messreihe der Rückschau, Wert für Wert
     gespeichert = MESS["rueckschau"]["zellen"][int(g.zid[1:]) - 1]["mengen"][0]
-    assert (gespeichert["a"], gespeichert["b"], gespeichert["c"], gespeichert["d"]) == (menge["a"], menge["b"], menge["c"], menge["d"])
+    # Ausfälle exakt, Regret bis auf die letzte Stelle der Gleitkommazahl (numpy/BLAS summieren je Plattform in anderer Reihenfolge; die Linux-CI lieferte …059 statt …057)
+    for schluessel in "abcd":
+        assert gespeichert[schluessel]["ausfaelle"] == menge[schluessel]["ausfaelle"], schluessel
+        assert gespeichert[schluessel]["regret"] == pytest.approx(menge[schluessel]["regret"], rel=1e-9, abs=1e-9), schluessel
 
 
 def test_die_zahlen_der_gegenprobe_stehen_in_den_readme_der_stuecke_3_und_4():
