@@ -1,0 +1,1318 @@
+{
+ "rueckschau": {
+  "regel_pruefsumme": null,
+  "mengen": [
+   100000,
+   200000,
+   300000
+  ],
+  "zellen": [
+   {
+    "rutschen": 0,
+    "lerner": 0,
+    "mengen": [
+     {
+      "start": 100000,
+      "labyrinthe": 40,
+      "a": {
+       "regret": 0.0,
+       "ausfaelle": 0
+      },
+      "b": {
+       "regret": 0.0,
+       "ausfaelle": 0
+      },
+      "c": {
+       "regret": 0.0,
+       "ausfaelle": 0
+      },
+      "d": {
+       "regret": 0.0,
+       "ausfaelle": 0
+      },
+      "paare": {
+       "a": 18.2,
+       "b": 200.2,
+       "c": 200.2
+      }
+     },
+     {
+      "start": 200000,
+      "labyrinthe": 40,
+      "a": {
+       "regret": 0.0,
+       "ausfaelle": 0
+      },
+      "b": {
+       "regret": 0.0,
+       "ausfaelle": 0
+      },
+      "c": {
+       "regret": 0.0,
+       "ausfaelle": 0
+      },
+      "d": {
+       "regret": 0.0,
+       "ausfaelle": 0
+      },
+      "paare": {
+       "a": 18.05,
+       "b": 198.55,
+       "c": 198.55
+      }
+     },
+     {
+      "start": 300000,
+      "labyrinthe": 40,
+      "a": {
+       "regret": 0.0,
+       "ausfaelle": 0
+      },
+      "b": {
+       "regret": 0.0,
+       "ausfaelle": 0
+      },
+      "c": {
+       "regret": 0.0,
+       "ausfaelle": 0
+      },
+      "d": {
+       "regret": 0.0,
+       "ausfaelle": 0
+      },
+      "paare": {
+       "a": 18.1,
+       "b": 199.1,
+       "c": 199.1
+      }
+     }
+    ]
+   },
+   {
+    "rutschen": 0,
+    "lerner": 1,
+    "mengen": [
+     {
+      "start": 100000,
+      "labyrinthe": 40,
+      "a": {
+       "regret": 0.0,
+       "ausfaelle": 0
+      },
+      "b": {
+       "regret": 0.0,
+       "ausfaelle": 0
+      },
+      "c": {
+       "regret": 0.0,
+       "ausfaelle": 0
+      },
+      "d": {
+       "regret": 0.0,
+       "ausfaelle": 0
+      },
+      "paare": {
+       "a": 18.2,
+       "b": 200.2,
+       "c": 200.2
+      }
+     },
+     {
+      "start": 200000,
+      "labyrinthe": 40,
+      "a": {
+       "regret": 0.0,
+       "ausfaelle": 0
+      },
+      "b": {
+       "regret": 0.0,
+       "ausfaelle": 0
+      },
+      "c": {
+       "regret": 0.0,
+       "ausfaelle": 0
+      },
+      "d": {
+       "regret": 0.0,
+       "ausfaelle": 0
+      },
+      "paare": {
+       "a": 18.05,
+       "b": 198.55,
+       "c": 198.55
+      }
+     },
+     {
+      "start": 300000,
+      "labyrinthe": 40,
+      "a": {
+       "regret": 0.0,
+       "ausfaelle": 0
+      },
+      "b": {
+       "regret": 0.0,
+       "ausfaelle": 0
+      },
+      "c": {
+       "regret": 0.0,
+       "ausfaelle": 0
+      },
+      "d": {
+       "regret": 0.0,
+       "ausfaelle": 0
+      },
+      "paare": {
+       "a": 18.1,
+       "b": 199.1,
+       "c": 199.1
+      }
+     }
+    ]
+   },
+   {
+    "rutschen": 0,
+    "lerner": 2,
+    "mengen": [
+     {
+      "start": 100000,
+      "labyrinthe": 40,
+      "a": {
+       "regret": 55.6,
+       "ausfaelle": 31
+      },
+      "b": {
+       "regret": 55.6,
+       "ausfaelle": 31
+      },
+      "c": {
+       "regret": 39.5,
+       "ausfaelle": 22
+      },
+      "d": {
+       "regret": 55.6,
+       "ausfaelle": 31
+      },
+      "paare": {
+       "a": 18.2,
+       "b": 200.2,
+       "c": 575.75
+      }
+     },
+     {
+      "start": 200000,
+      "labyrinthe": 40,
+      "a": {
+       "regret": 39.55,
+       "ausfaelle": 22
+      },
+      "b": {
+       "regret": 39.55,
+       "ausfaelle": 22
+      },
+      "c": {
+       "regret": 35.95,
+       "ausfaelle": 20
+      },
+      "d": {
+       "regret": 39.55,
+       "ausfaelle": 22
+      },
+      "paare": {
+       "a": 18.05,
+       "b": 198.55,
+       "c": 509.6
+      }
+     },
+     {
+      "start": 300000,
+      "labyrinthe": 40,
+      "a": {
+       "regret": 53.9,
+       "ausfaelle": 30
+      },
+      "b": {
+       "regret": 53.9,
+       "ausfaelle": 30
+      },
+      "c": {
+       "regret": 28.8,
+       "ausfaelle": 16
+      },
+      "d": {
+       "regret": 53.9,
+       "ausfaelle": 30
+      },
+      "paare": {
+       "a": 18.1,
+       "b": 199.1,
+       "c": 502.5
+      }
+     }
+    ]
+   },
+   {
+    "rutschen": 0,
+    "lerner": 3,
+    "mengen": [
+     {
+      "start": 100000,
+      "labyrinthe": 40,
+      "a": {
+       "regret": 23.25,
+       "ausfaelle": 13
+      },
+      "b": {
+       "regret": 23.25,
+       "ausfaelle": 13
+      },
+      "c": {
+       "regret": 0.0,
+       "ausfaelle": 0
+      },
+      "d": {
+       "regret": 23.25,
+       "ausfaelle": 13
+      },
+      "paare": {
+       "a": 18.2,
+       "b": 200.2,
+       "c": 252.35
+      }
+     },
+     {
+      "start": 200000,
+      "labyrinthe": 40,
+      "a": {
+       "regret": 14.4,
+       "ausfaelle": 8
+      },
+      "b": {
+       "regret": 14.4,
+       "ausfaelle": 8
+      },
+      "c": {
+       "regret": 1.8,
+       "ausfaelle": 1
+      },
+      "d": {
+       "regret": 14.4,
+       "ausfaelle": 8
+      },
+      "paare": {
+       "a": 18.05,
+       "b": 198.55,
+       "c": 235.75
+      }
+     },
+     {
+      "start": 300000,
+      "labyrinthe": 40,
+      "a": {
+       "regret": 16.15,
+       "ausfaelle": 9
+      },
+      "b": {
+       "regret": 16.15,
+       "ausfaelle": 9
+      },
+      "c": {
+       "regret": 0.0,
+       "ausfaelle": 0
+      },
+      "d": {
+       "regret": 16.15,
+       "ausfaelle": 9
+      },
+      "paare": {
+       "a": 18.1,
+       "b": 199.1,
+       "c": 229.75
+      }
+     }
+    ]
+   },
+   {
+    "rutschen": 10,
+    "lerner": 0,
+    "mengen": [
+     {
+      "start": 100000,
+      "labyrinthe": 40,
+      "a": {
+       "regret": 11.161348840213059,
+       "ausfaelle": 38
+      },
+      "b": {
+       "regret": 2.331271487741907,
+       "ausfaelle": 1
+      },
+      "c": {
+       "regret": 2.9860895030694743,
+       "ausfaelle": 7
+      },
+      "d": {
+       "regret": 0.35458882377612255,
+       "ausfaelle": 0
+      },
+      "paare": {
+       "a": 20.2,
+       "b": 223.25,
+       "c": 282.75
+      }
+     },
+     {
+      "start": 200000,
+      "labyrinthe": 40,
+      "a": {
+       "regret": 15.548760124732928,
+       "ausfaelle": 38
+      },
+      "b": {
+       "regret": 2.3551813032899553,
+       "ausfaelle": 0
+      },
+      "c": {
+       "regret": 2.8762783692403047,
+       "ausfaelle": 6
+      },
+      "d": {
+       "regret": 0.29183342901213344,
+       "ausfaelle": 0
+      },
+      "paare": {
+       "a": 20.325,
+       "b": 220.775,
+       "c": 282.6
+      }
+     },
+     {
+      "start": 300000,
+      "labyrinthe": 40,
+      "a": {
+       "regret": 10.781356844204698,
+       "ausfaelle": 35
+      },
+      "b": {
+       "regret": 2.219076730988964,
+       "ausfaelle": 0
+      },
+      "c": {
+       "regret": 2.7886764415009218,
+       "ausfaelle": 5
+      },
+      "d": {
+       "regret": 0.34846292750409713,
+       "ausfaelle": 0
+      },
+      "paare": {
+       "a": 20.325,
+       "b": 221.925,
+       "c": 277.3
+      }
+     }
+    ]
+   },
+   {
+    "rutschen": 10,
+    "lerner": 1,
+    "mengen": [
+     {
+      "start": 100000,
+      "labyrinthe": 40,
+      "a": {
+       "regret": 12.689363339783126,
+       "ausfaelle": 34
+      },
+      "b": {
+       "regret": 2.4149865311895478,
+       "ausfaelle": 7
+      },
+      "c": {
+       "regret": 2.6566702401991233,
+       "ausfaelle": 4
+      },
+      "d": {
+       "regret": 0.3367833139176821,
+       "ausfaelle": 0
+      },
+      "paare": {
+       "a": 20.2,
+       "b": 223.25,
+       "c": 278.475
+      }
+     },
+     {
+      "start": 200000,
+      "labyrinthe": 40,
+      "a": {
+       "regret": 12.628915843974147,
+       "ausfaelle": 34
+      },
+      "b": {
+       "regret": 3.030727277270093,
+       "ausfaelle": 6
+      },
+      "c": {
+       "regret": 2.9878097046796754,
+       "ausfaelle": 9
+      },
+      "d": {
+       "regret": 0.3335892378555865,
+       "ausfaelle": 0
+      },
+      "paare": {
+       "a": 20.325,
+       "b": 220.775,
+       "c": 277.175
+      }
+     },
+     {
+      "start": 300000,
+      "labyrinthe": 40,
+      "a": {
+       "regret": 13.062120017458478,
+       "ausfaelle": 34
+      },
+      "b": {
+       "regret": 2.1966995829665485,
+       "ausfaelle": 3
+      },
+      "c": {
+       "regret": 3.254963669485771,
+       "ausfaelle": 9
+      },
+      "d": {
+       "regret": 0.40457072114661796,
+       "ausfaelle": 0
+      },
+      "paare": {
+       "a": 20.325,
+       "b": 221.925,
+       "c": 273.375
+      }
+     }
+    ]
+   },
+   {
+    "rutschen": 10,
+    "lerner": 3,
+    "mengen": [
+     {
+      "start": 100000,
+      "labyrinthe": 40,
+      "a": {
+       "regret": 16.6343753532178,
+       "ausfaelle": 27
+      },
+      "b": {
+       "regret": 12.915001633781179,
+       "ausfaelle": 24
+      },
+      "c": {
+       "regret": 12.669019109194446,
+       "ausfaelle": 12
+      },
+      "d": {
+       "regret": 15.798751401540168,
+       "ausfaelle": 25
+      },
+      "paare": {
+       "a": 20.2,
+       "b": 223.25,
+       "c": 331.25
+      }
+     },
+     {
+      "start": 200000,
+      "labyrinthe": 40,
+      "a": {
+       "regret": 18.61449202685053,
+       "ausfaelle": 24
+      },
+      "b": {
+       "regret": 12.071445829294692,
+       "ausfaelle": 22
+      },
+      "c": {
+       "regret": 16.00000272008063,
+       "ausfaelle": 20
+      },
+      "d": {
+       "regret": 11.648810562506881,
+       "ausfaelle": 16
+      },
+      "paare": {
+       "a": 20.325,
+       "b": 220.775,
+       "c": 308.0
+      }
+     },
+     {
+      "start": 300000,
+      "labyrinthe": 40,
+      "a": {
+       "regret": 14.530146357522995,
+       "ausfaelle": 20
+      },
+      "b": {
+       "regret": 6.958790481094155,
+       "ausfaelle": 10
+      },
+      "c": {
+       "regret": 7.3122998575913485,
+       "ausfaelle": 10
+      },
+      "d": {
+       "regret": 6.944050954353808,
+       "ausfaelle": 11
+      },
+      "paare": {
+       "a": 20.325,
+       "b": 221.925,
+       "c": 288.175
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "frisch": {
+  "regel_pruefsumme": "3f0b54cfa0ab91c670308f5f184c60a9b7faf0723f4e5bc627e7157b26a42862",
+  "mengen": [
+   400000,
+   500000,
+   600000
+  ],
+  "zellen": [
+   {
+    "rutschen": 5,
+    "lerner": 0,
+    "mengen": [
+     {
+      "start": 400000,
+      "labyrinthe": 40,
+      "a": {
+       "regret": 7.997548534939417,
+       "ausfaelle": 14
+      },
+      "b": {
+       "regret": 1.926590116162071,
+       "ausfaelle": 0
+      },
+      "c": {
+       "regret": 2.6188458098402934,
+       "ausfaelle": 3
+      },
+      "d": {
+       "regret": 0.38982888676091565,
+       "ausfaelle": 0
+      },
+      "paare": {
+       "a": 19.075,
+       "b": 210.25,
+       "c": 242.725
+      }
+     },
+     {
+      "start": 500000,
+      "labyrinthe": 40,
+      "a": {
+       "regret": 8.111262529605394,
+       "ausfaelle": 13
+      },
+      "b": {
+       "regret": 1.692411334170608,
+       "ausfaelle": 0
+      },
+      "c": {
+       "regret": 1.9856184361106315,
+       "ausfaelle": 1
+      },
+      "d": {
+       "regret": 0.3494504378596052,
+       "ausfaelle": 0
+      },
+      "paare": {
+       "a": 19.25,
+       "b": 209.6,
+       "c": 240.2
+      }
+     },
+     {
+      "start": 600000,
+      "labyrinthe": 40,
+      "a": {
+       "regret": 8.246495496169132,
+       "ausfaelle": 13
+      },
+      "b": {
+       "regret": 1.5753123690654713,
+       "ausfaelle": 0
+      },
+      "c": {
+       "regret": 2.0280299773309984,
+       "ausfaelle": 0
+      },
+      "d": {
+       "regret": 0.408114131835284,
+       "ausfaelle": 0
+      },
+      "paare": {
+       "a": 19.075,
+       "b": 211.025,
+       "c": 245.425
+      }
+     }
+    ]
+   },
+   {
+    "rutschen": 5,
+    "lerner": 1,
+    "mengen": [
+     {
+      "start": 400000,
+      "labyrinthe": 40,
+      "a": {
+       "regret": 10.461917586861823,
+       "ausfaelle": 28
+      },
+      "b": {
+       "regret": 3.8382754469739475,
+       "ausfaelle": 8
+      },
+      "c": {
+       "regret": 4.3924696601069115,
+       "ausfaelle": 13
+      },
+      "d": {
+       "regret": 0.5508408955198754,
+       "ausfaelle": 0
+      },
+      "paare": {
+       "a": 19.075,
+       "b": 210.25,
+       "c": 258.55
+      }
+     },
+     {
+      "start": 500000,
+      "labyrinthe": 40,
+      "a": {
+       "regret": 10.739367336854121,
+       "ausfaelle": 27
+      },
+      "b": {
+       "regret": 2.300284547465966,
+       "ausfaelle": 4
+      },
+      "c": {
+       "regret": 3.0249531604252553,
+       "ausfaelle": 6
+      },
+      "d": {
+       "regret": 0.446674401789651,
+       "ausfaelle": 0
+      },
+      "paare": {
+       "a": 19.25,
+       "b": 209.6,
+       "c": 257.225
+      }
+     },
+     {
+      "start": 600000,
+      "labyrinthe": 40,
+      "a": {
+       "regret": 11.760585074405759,
+       "ausfaelle": 22
+      },
+      "b": {
+       "regret": 1.977480704353065,
+       "ausfaelle": 4
+      },
+      "c": {
+       "regret": 2.881283453051411,
+       "ausfaelle": 7
+      },
+      "d": {
+       "regret": 0.428243455355063,
+       "ausfaelle": 0
+      },
+      "paare": {
+       "a": 19.075,
+       "b": 211.025,
+       "c": 260.8
+      }
+     }
+    ]
+   },
+   {
+    "rutschen": 5,
+    "lerner": 2,
+    "mengen": [
+     {
+      "start": 400000,
+      "labyrinthe": 40,
+      "a": {
+       "regret": 43.312809028850225,
+       "ausfaelle": 33
+      },
+      "b": {
+       "regret": 40.89237103757557,
+       "ausfaelle": 34
+      },
+      "c": {
+       "regret": 33.20418533946492,
+       "ausfaelle": 28
+      },
+      "d": {
+       "regret": 42.031939964204824,
+       "ausfaelle": 33
+      },
+      "paare": {
+       "a": 19.075,
+       "b": 210.25,
+       "c": 549.525
+      }
+     },
+     {
+      "start": 500000,
+      "labyrinthe": 40,
+      "a": {
+       "regret": 43.74469225530106,
+       "ausfaelle": 34
+      },
+      "b": {
+       "regret": 46.29883297841466,
+       "ausfaelle": 37
+      },
+      "c": {
+       "regret": 25.278976088142535,
+       "ausfaelle": 16
+      },
+      "d": {
+       "regret": 46.706074574236446,
+       "ausfaelle": 36
+      },
+      "paare": {
+       "a": 19.25,
+       "b": 209.6,
+       "c": 516.8
+      }
+     },
+     {
+      "start": 600000,
+      "labyrinthe": 40,
+      "a": {
+       "regret": 46.067031205081285,
+       "ausfaelle": 35
+      },
+      "b": {
+       "regret": 43.58164961798512,
+       "ausfaelle": 34
+      },
+      "c": {
+       "regret": 43.28998175229451,
+       "ausfaelle": 28
+      },
+      "d": {
+       "regret": 44.1763467142919,
+       "ausfaelle": 34
+      },
+      "paare": {
+       "a": 19.075,
+       "b": 211.025,
+       "c": 604.1
+      }
+     }
+    ]
+   },
+   {
+    "rutschen": 5,
+    "lerner": 3,
+    "mengen": [
+     {
+      "start": 400000,
+      "labyrinthe": 40,
+      "a": {
+       "regret": 20.92575646235368,
+       "ausfaelle": 22
+      },
+      "b": {
+       "regret": 14.964262534705512,
+       "ausfaelle": 15
+      },
+      "c": {
+       "regret": 6.761641135044182,
+       "ausfaelle": 13
+      },
+      "d": {
+       "regret": 15.316076909677303,
+       "ausfaelle": 14
+      },
+      "paare": {
+       "a": 19.075,
+       "b": 210.25,
+       "c": 292.025
+      }
+     },
+     {
+      "start": 500000,
+      "labyrinthe": 40,
+      "a": {
+       "regret": 14.260268801901237,
+       "ausfaelle": 15
+      },
+      "b": {
+       "regret": 11.870230994171603,
+       "ausfaelle": 14
+      },
+      "c": {
+       "regret": 5.156846109281892,
+       "ausfaelle": 7
+      },
+      "d": {
+       "regret": 10.811065391193655,
+       "ausfaelle": 12
+      },
+      "paare": {
+       "a": 19.25,
+       "b": 209.6,
+       "c": 275.625
+      }
+     },
+     {
+      "start": 600000,
+      "labyrinthe": 40,
+      "a": {
+       "regret": 18.75174698940739,
+       "ausfaelle": 22
+      },
+      "b": {
+       "regret": 15.989429117763944,
+       "ausfaelle": 19
+      },
+      "c": {
+       "regret": 4.747335386012168,
+       "ausfaelle": 7
+      },
+      "d": {
+       "regret": 13.270481156494833,
+       "ausfaelle": 17
+      },
+      "paare": {
+       "a": 19.075,
+       "b": 211.025,
+       "c": 287.6
+      }
+     }
+    ]
+   },
+   {
+    "rutschen": 15,
+    "lerner": 0,
+    "mengen": [
+     {
+      "start": 400000,
+      "labyrinthe": 40,
+      "a": {
+       "regret": 16.30132192520508,
+       "ausfaelle": 38
+      },
+      "b": {
+       "regret": 2.495271993788128,
+       "ausfaelle": 0
+      },
+      "c": {
+       "regret": 2.818865759951346,
+       "ausfaelle": 5
+      },
+      "d": {
+       "regret": 0.26749687021467916,
+       "ausfaelle": 0
+      },
+      "paare": {
+       "a": 22.575,
+       "b": 237.325,
+       "c": 304.3
+      }
+     },
+     {
+      "start": 500000,
+      "labyrinthe": 40,
+      "a": {
+       "regret": 18.03161731964891,
+       "ausfaelle": 40
+      },
+      "b": {
+       "regret": 2.385743636849816,
+       "ausfaelle": 1
+      },
+      "c": {
+       "regret": 3.235230981258617,
+       "ausfaelle": 9
+      },
+      "d": {
+       "regret": 0.2476533733346818,
+       "ausfaelle": 0
+      },
+      "paare": {
+       "a": 21.2,
+       "b": 232.025,
+       "c": 308.2
+      }
+     },
+     {
+      "start": 600000,
+      "labyrinthe": 40,
+      "a": {
+       "regret": 18.364835125952133,
+       "ausfaelle": 40
+      },
+      "b": {
+       "regret": 2.3862363478978885,
+       "ausfaelle": 2
+      },
+      "c": {
+       "regret": 3.115706777830054,
+       "ausfaelle": 4
+      },
+      "d": {
+       "regret": 0.2816925012011498,
+       "ausfaelle": 0
+      },
+      "paare": {
+       "a": 21.05,
+       "b": 239.6,
+       "c": 301.3
+      }
+     }
+    ]
+   },
+   {
+    "rutschen": 15,
+    "lerner": 1,
+    "mengen": [
+     {
+      "start": 400000,
+      "labyrinthe": 40,
+      "a": {
+       "regret": 10.912763172120293,
+       "ausfaelle": 33
+      },
+      "b": {
+       "regret": 1.8105429176552739,
+       "ausfaelle": 2
+      },
+      "c": {
+       "regret": 2.125185481012854,
+       "ausfaelle": 4
+      },
+      "d": {
+       "regret": 0.2761993966014503,
+       "ausfaelle": 0
+      },
+      "paare": {
+       "a": 22.575,
+       "b": 237.325,
+       "c": 282.05
+      }
+     },
+     {
+      "start": 500000,
+      "labyrinthe": 40,
+      "a": {
+       "regret": 13.494937699743025,
+       "ausfaelle": 29
+      },
+      "b": {
+       "regret": 1.3514046139189149,
+       "ausfaelle": 0
+      },
+      "c": {
+       "regret": 2.3772642671462636,
+       "ausfaelle": 7
+      },
+      "d": {
+       "regret": 0.19733445170739988,
+       "ausfaelle": 0
+      },
+      "paare": {
+       "a": 21.2,
+       "b": 232.025,
+       "c": 279.675
+      }
+     },
+     {
+      "start": 600000,
+      "labyrinthe": 40,
+      "a": {
+       "regret": 14.015428672296451,
+       "ausfaelle": 32
+      },
+      "b": {
+       "regret": 1.592799996773201,
+       "ausfaelle": 2
+      },
+      "c": {
+       "regret": 2.268731512156692,
+       "ausfaelle": 6
+      },
+      "d": {
+       "regret": 0.22714029183018036,
+       "ausfaelle": 0
+      },
+      "paare": {
+       "a": 21.05,
+       "b": 239.6,
+       "c": 283.15
+      }
+     }
+    ]
+   },
+   {
+    "rutschen": 15,
+    "lerner": 2,
+    "mengen": [
+     {
+      "start": 400000,
+      "labyrinthe": 40,
+      "a": {
+       "regret": 29.009222423413018,
+       "ausfaelle": 37
+      },
+      "b": {
+       "regret": 27.572359548005704,
+       "ausfaelle": 36
+      },
+      "c": {
+       "regret": 26.686466532575587,
+       "ausfaelle": 29
+      },
+      "d": {
+       "regret": 29.265704454246578,
+       "ausfaelle": 35
+      },
+      "paare": {
+       "a": 22.575,
+       "b": 237.325,
+       "c": 548.55
+      }
+     },
+     {
+      "start": 500000,
+      "labyrinthe": 40,
+      "a": {
+       "regret": 28.08893533955478,
+       "ausfaelle": 38
+      },
+      "b": {
+       "regret": 25.19470104526577,
+       "ausfaelle": 36
+      },
+      "c": {
+       "regret": 22.71305862499421,
+       "ausfaelle": 27
+      },
+      "d": {
+       "regret": 25.718223518092806,
+       "ausfaelle": 36
+      },
+      "paare": {
+       "a": 21.2,
+       "b": 232.025,
+       "c": 466.075
+      }
+     },
+     {
+      "start": 600000,
+      "labyrinthe": 40,
+      "a": {
+       "regret": 33.3545112169359,
+       "ausfaelle": 36
+      },
+      "b": {
+       "regret": 29.85175567286742,
+       "ausfaelle": 37
+      },
+      "c": {
+       "regret": 26.599277432953933,
+       "ausfaelle": 32
+      },
+      "d": {
+       "regret": 28.130742621992,
+       "ausfaelle": 37
+      },
+      "paare": {
+       "a": 21.05,
+       "b": 239.6,
+       "c": 508.0
+      }
+     }
+    ]
+   },
+   {
+    "rutschen": 15,
+    "lerner": 3,
+    "mengen": [
+     {
+      "start": 400000,
+      "labyrinthe": 40,
+      "a": {
+       "regret": 11.591392678953838,
+       "ausfaelle": 26
+      },
+      "b": {
+       "regret": 8.894015651290394,
+       "ausfaelle": 17
+      },
+      "c": {
+       "regret": 5.855046886827349,
+       "ausfaelle": 12
+      },
+      "d": {
+       "regret": 8.926195170474239,
+       "ausfaelle": 17
+      },
+      "paare": {
+       "a": 22.575,
+       "b": 237.325,
+       "c": 331.575
+      }
+     },
+     {
+      "start": 500000,
+      "labyrinthe": 40,
+      "a": {
+       "regret": 11.307248754897836,
+       "ausfaelle": 22
+      },
+      "b": {
+       "regret": 5.934631000779463,
+       "ausfaelle": 16
+      },
+      "c": {
+       "regret": 6.299861786616438,
+       "ausfaelle": 10
+      },
+      "d": {
+       "regret": 5.1877747477391285,
+       "ausfaelle": 14
+      },
+      "paare": {
+       "a": 21.2,
+       "b": 232.025,
+       "c": 310.525
+      }
+     },
+     {
+      "start": 600000,
+      "labyrinthe": 40,
+      "a": {
+       "regret": 12.558677740859466,
+       "ausfaelle": 25
+      },
+      "b": {
+       "regret": 9.17083436716749,
+       "ausfaelle": 20
+      },
+      "c": {
+       "regret": 10.307473360926119,
+       "ausfaelle": 19
+      },
+      "d": {
+       "regret": 7.859728684219434,
+       "ausfaelle": 21
+      },
+      "paare": {
+       "a": 21.05,
+       "b": 239.6,
+       "c": 316.1
+      }
+     }
+    ]
+   },
+   {
+    "rutschen": 10,
+    "lerner": 2,
+    "mengen": [
+     {
+      "start": 400000,
+      "labyrinthe": 40,
+      "a": {
+       "regret": 34.32590191015938,
+       "ausfaelle": 35
+      },
+      "b": {
+       "regret": 35.91330113666882,
+       "ausfaelle": 35
+      },
+      "c": {
+       "regret": 39.43293294300341,
+       "ausfaelle": 34
+      },
+      "d": {
+       "regret": 33.31048944200633,
+       "ausfaelle": 35
+      },
+      "paare": {
+       "a": 20.35,
+       "b": 221.3,
+       "c": 558.375
+      }
+     },
+     {
+      "start": 500000,
+      "labyrinthe": 40,
+      "a": {
+       "regret": 33.35632679765651,
+       "ausfaelle": 38
+      },
+      "b": {
+       "regret": 31.49214026913105,
+       "ausfaelle": 38
+      },
+      "c": {
+       "regret": 25.06208452163919,
+       "ausfaelle": 28
+      },
+      "d": {
+       "regret": 31.045021031816095,
+       "ausfaelle": 35
+      },
+      "paare": {
+       "a": 19.525,
+       "b": 219.575,
+       "c": 497.1
+      }
+     },
+     {
+      "start": 600000,
+      "labyrinthe": 40,
+      "a": {
+       "regret": 39.25312335134896,
+       "ausfaelle": 36
+      },
+      "b": {
+       "regret": 32.43349577095369,
+       "ausfaelle": 37
+      },
+      "c": {
+       "regret": 37.05519565257406,
+       "ausfaelle": 31
+      },
+      "d": {
+       "regret": 33.17182830607577,
+       "ausfaelle": 35
+      },
+      "paare": {
+       "a": 19.875,
+       "b": 224.55,
+       "c": 531.25
+      }
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,648 @@
+{
+ "meta": {
+  "gelesen": "2026-12-14",
+  "beschreibung": "Zahlen aus den README und den tests/test_claims.py der gebauten Stücke; jede Zeile trägt wörtliche Zitate, ein Test prüft sie gegen die Schwester-Ordner (übersprungen, wenn sie fehlen).",
+  "groessen": {
+   "3": 16701,
+   "4": 21064,
+   "5": 23531,
+   "6": 24779,
+   "7": 23788,
+   "8": 24595,
+   "9": 20275,
+   "10": 26055
+  }
+ },
+ "zellen": [
+  {
+   "id": "Q1",
+   "gruppe": "rueckschau",
+   "gezaehlt": true,
+   "stueck": 6,
+   "titel": "Tabelle, vielgestaltiger Experte (mix), ohne Rutschen: DAgger mit zufälliger Beschriftung",
+   "datenlage": {
+    "streuen": false,
+    "abfragen": true,
+    "trifft_demos": true,
+    "vielgestaltig": true
+   },
+   "mengen": [
+    "Haupt",
+    "Hold-out"
+   ],
+   "einheit": "Regret im Mittel über 40 Labyrinthe je Menge",
+   "werte": {
+    "regret": {
+     "a": [
+      0.0,
+      0.0
+     ],
+     "b": [
+      0.0,
+      0.0
+     ],
+     "c": [
+      3.4,
+      1.41
+     ]
+    },
+    "ausfaelle": {
+     "a": [
+      0,
+      0
+     ],
+     "b": [
+      0,
+      0
+     ],
+     "c": [
+      7,
+      4
+     ]
+    }
+   },
+   "text": {
+    "a": "0,00 | 0,00",
+    "b": "0,00 | 0,00",
+    "c": "3,40 | 1,41 (Ausfälle 7 | 4)"
+   },
+   "hinweis": "Ausfälle von a und b (0) folgen aus dem Regret 0,00 im Mittel; Verfahren a = Klonen mit einem Lauf, b = Klonen mit 1 + 10 Läufen, c = DAgger mit zufälliger Beschriftung nach zehn Runden (Stück 6).",
+   "zitate": [
+    {
+     "stueck": 6,
+     "datei": "README.md",
+     "text": "Regret 0,00 bei *N* = 1, 3, 8, 21 und 55, bei jedem der vier Experten, in beiden Mengen, 0 Ausfälle"
+    },
+    {
+     "stueck": 6,
+     "datei": "README.md",
+     "text": "Verhaltensklonen mit 1 + *k* Läufen des mix- oder det-Experten 0,00"
+    },
+    {
+     "stueck": 6,
+     "datei": "README.md",
+     "text": "mix-Beschriftung 0,00 \\| 27,69 (31) \\| 19,05 (27) \\| 5,65 (10) \\| 3,40 (7)"
+    },
+    {
+     "stueck": 6,
+     "datei": "README.md",
+     "text": "(Hold-out 0,00 \\| 29,28 (34) \\| 22,10 (29) \\| 6,30 (9) \\| 1,41 (4))"
+    }
+   ]
+  },
+  {
+   "id": "Q2",
+   "gruppe": "rueckschau",
+   "gezaehlt": true,
+   "stueck": 6,
+   "titel": "Baum Tiefe 5, vielgestaltiger Experte (mix), ohne Rutschen: DAgger mit zufälliger Beschriftung",
+   "datenlage": {
+    "streuen": false,
+    "abfragen": true,
+    "trifft_demos": false,
+    "vielgestaltig": true
+   },
+   "mengen": [
+    "Haupt",
+    "Hold-out"
+   ],
+   "einheit": "Regret im Mittel über 40 Labyrinthe je Menge",
+   "werte": {
+    "regret": {
+     "a": [
+      34.2,
+      30.55
+     ],
+     "b": [
+      30.6,
+      21.55
+     ],
+     "c": [
+      19.8,
+      12.55
+     ]
+    },
+    "ausfaelle": null
+   },
+   "text": {
+    "a": "34,20 | 30,55",
+    "b": "30,60 | 21,55",
+    "c": "19,80 | 12,55"
+   },
+   "hinweis": "Die Quelle nennt für b und c keine Ausfälle; gezählt wird hier nur der Regret. a = Runde 0 (ein Lauf des mix-Experten), b = Klonen mit mix-Läufen nach zehn Runden (11 Läufe), c = DAgger mit mix-Beschriftung nach zehn Runden.",
+   "zitate": [
+    {
+     "stueck": 6,
+     "datei": "README.md",
+     "text": "mix-Beschriftung 34,20 \\| 35,85 \\| 37,65 \\| 28,80 \\| 19,80, Verhaltensklonen mit mix-Läufen 34,20 \\| 32,30 \\| 28,80 \\| 30,60 \\| 30,60"
+    },
+    {
+     "stueck": 6,
+     "datei": "README.md",
+     "text": "mix 30,55 \\| 34,20 \\| 32,40 \\| 23,40 \\| 12,55, Verhaltensklonen 30,55 \\| 27,00 \\| 28,80 \\| 18,00 \\| 21,55"
+    }
+   ]
+  },
+  {
+   "id": "V1",
+   "gruppe": "vorhersage1",
+   "gezaehlt": true,
+   "stueck": 10,
+   "titel": "Dispatching (wT): Logit, fünf Merkmale, 20 Instanzen",
+   "datenlage": {
+    "streuen": false,
+    "abfragen": true,
+    "trifft_demos": false
+   },
+   "mengen": [
+    "fünf Pools"
+   ],
+   "einheit": "Lücke gegen das Optimum (Summe der Kosten / Summe der Optima − 1); kleinster und größter Wert über die fünf Pools",
+   "werte": {
+    "regret": {
+     "b": [
+      0.154,
+      0.199
+     ],
+     "c": [
+      0.156,
+      0.179
+     ]
+    },
+    "ausfaelle": null
+   },
+   "text": {
+    "b": "0,177 (0,154 bis 0,199)",
+    "c": "0,163 (0,156 bis 0,179)"
+   },
+   "hinweis": "b = Verhaltensklonen mit sechsmal so vielen gelösten Instanzen, c = DAgger (fünf Runden, auf denselben Instanzen). Ein Vergleich mit einem Lauf (a) steht in der Quelle nicht für jede Zelle.",
+   "zitate": [
+    {
+     "stueck": 10,
+     "datei": "README.md",
+     "text": "0,163 (0,156 bis 0,179) gegen 0,177 (0,154 bis 0,199)"
+    }
+   ]
+  },
+  {
+   "id": "V2",
+   "gruppe": "vorhersage1",
+   "gezaehlt": true,
+   "stueck": 10,
+   "titel": "Dispatching (wT): Logit, fünf Merkmale, 100 Instanzen",
+   "datenlage": {
+    "streuen": false,
+    "abfragen": true,
+    "trifft_demos": false
+   },
+   "mengen": [
+    "fünf Pools"
+   ],
+   "einheit": "Lücke gegen das Optimum (Summe der Kosten / Summe der Optima − 1); kleinster und größter Wert über die fünf Pools",
+   "werte": {
+    "regret": {
+     "b": [
+      0.166,
+      0.201
+     ],
+     "c": [
+      0.131,
+      0.183
+     ]
+    },
+    "ausfaelle": null
+   },
+   "text": {
+    "b": "0,183 (0,166 bis 0,201)",
+    "c": "0,153 (0,131 bis 0,183)"
+   },
+   "hinweis": "b = Verhaltensklonen mit sechsmal so vielen gelösten Instanzen, c = DAgger (fünf Runden, auf denselben Instanzen). Ein Vergleich mit einem Lauf (a) steht in der Quelle nicht für jede Zelle.",
+   "zitate": [
+    {
+     "stueck": 10,
+     "datei": "README.md",
+     "text": "0,153 (0,131 bis 0,183) gegen 0,183 (0,166 bis 0,201)"
+    }
+   ]
+  },
+  {
+   "id": "V3",
+   "gruppe": "vorhersage1",
+   "gezaehlt": true,
+   "stueck": 10,
+   "titel": "Dispatching (wT): Baum Tiefe 3, 20 Instanzen",
+   "datenlage": {
+    "streuen": false,
+    "abfragen": true,
+    "trifft_demos": false
+   },
+   "mengen": [
+    "fünf Pools"
+   ],
+   "einheit": "Lücke gegen das Optimum (Summe der Kosten / Summe der Optima − 1); kleinster und größter Wert über die fünf Pools",
+   "werte": {
+    "regret": {
+     "b": [
+      0.602,
+      1.041
+     ],
+     "c": [
+      0.506,
+      0.618
+     ]
+    },
+    "ausfaelle": null
+   },
+   "text": {
+    "b": "0,871 (0,602 bis 1,041)",
+    "c": "0,552 (0,506 bis 0,618)"
+   },
+   "hinweis": "b = Verhaltensklonen mit sechsmal so vielen gelösten Instanzen, c = DAgger (fünf Runden, auf denselben Instanzen). Ein Vergleich mit einem Lauf (a) steht in der Quelle nicht für jede Zelle.",
+   "zitate": [
+    {
+     "stueck": 10,
+     "datei": "README.md",
+     "text": "0,552 (0,506 bis 0,618) gegen 0,871 (0,602 bis 1,041)"
+    }
+   ]
+  },
+  {
+   "id": "V4",
+   "gruppe": "vorhersage1",
+   "gezaehlt": true,
+   "stueck": 10,
+   "titel": "Dispatching (wT): Baum Tiefe 3, 100 Instanzen",
+   "datenlage": {
+    "streuen": false,
+    "abfragen": true,
+    "trifft_demos": false
+   },
+   "mengen": [
+    "fünf Pools"
+   ],
+   "einheit": "Lücke gegen das Optimum (Summe der Kosten / Summe der Optima − 1); kleinster und größter Wert über die fünf Pools",
+   "werte": {
+    "regret": {
+     "b": [
+      0.623,
+      0.857
+     ],
+     "c": [
+      0.447,
+      0.657
+     ]
+    },
+    "ausfaelle": null
+   },
+   "text": {
+    "b": "0,757 (0,623 bis 0,857)",
+    "c": "0,571 (0,447 bis 0,657)"
+   },
+   "hinweis": "b = Verhaltensklonen mit sechsmal so vielen gelösten Instanzen, c = DAgger (fünf Runden, auf denselben Instanzen). Ein Vergleich mit einem Lauf (a) steht in der Quelle nicht für jede Zelle.",
+   "zitate": [
+    {
+     "stueck": 10,
+     "datei": "README.md",
+     "text": "0,571 (0,447 bis 0,657) gegen 0,757 (0,623 bis 0,857)"
+    }
+   ]
+  },
+  {
+   "id": "V5",
+   "gruppe": "vorhersage1",
+   "gezaehlt": true,
+   "stueck": 10,
+   "titel": "Dispatching (wT): Baum Tiefe 5, 20 Instanzen",
+   "datenlage": {
+    "streuen": false,
+    "abfragen": true,
+    "trifft_demos": false
+   },
+   "mengen": [
+    "fünf Pools"
+   ],
+   "einheit": "Lücke gegen das Optimum (Summe der Kosten / Summe der Optima − 1); kleinster und größter Wert über die fünf Pools",
+   "werte": {
+    "regret": {
+     "b": [
+      0.512,
+      0.575
+     ],
+     "c": [
+      0.442,
+      0.801
+     ]
+    },
+    "ausfaelle": null
+   },
+   "text": {
+    "b": "0,553 (0,512 bis 0,575)",
+    "c": "0,635 (0,442 bis 0,801)"
+   },
+   "hinweis": "b = Verhaltensklonen mit sechsmal so vielen gelösten Instanzen, c = DAgger (fünf Runden, auf denselben Instanzen). Ein Vergleich mit einem Lauf (a) steht in der Quelle nicht für jede Zelle.",
+   "zitate": [
+    {
+     "stueck": 10,
+     "datei": "README.md",
+     "text": "Baum Tiefe 5: 0,635 gegen 0,553 und 0,521 gegen 0,452"
+    },
+    {
+     "stueck": 10,
+     "datei": "tests/test_claims.py",
+     "text": "0,635 (0,442 bis 0,801)"
+    },
+    {
+     "stueck": 10,
+     "datei": "tests/test_claims.py",
+     "text": "0,553 (0,512 bis 0,575)"
+    }
+   ]
+  },
+  {
+   "id": "V6",
+   "gruppe": "vorhersage1",
+   "gezaehlt": true,
+   "stueck": 10,
+   "titel": "Dispatching (wT): Baum Tiefe 5, 100 Instanzen",
+   "datenlage": {
+    "streuen": false,
+    "abfragen": true,
+    "trifft_demos": false
+   },
+   "mengen": [
+    "fünf Pools"
+   ],
+   "einheit": "Lücke gegen das Optimum (Summe der Kosten / Summe der Optima − 1); kleinster und größter Wert über die fünf Pools",
+   "werte": {
+    "regret": {
+     "b": [
+      0.403,
+      0.51
+     ],
+     "c": [
+      0.434,
+      0.687
+     ]
+    },
+    "ausfaelle": null
+   },
+   "text": {
+    "b": "0,452 (0,403 bis 0,510)",
+    "c": "0,521 (0,434 bis 0,687)"
+   },
+   "hinweis": "b = Verhaltensklonen mit sechsmal so vielen gelösten Instanzen, c = DAgger (fünf Runden, auf denselben Instanzen). Ein Vergleich mit einem Lauf (a) steht in der Quelle nicht für jede Zelle.",
+   "zitate": [
+    {
+     "stueck": 10,
+     "datei": "README.md",
+     "text": "Baum Tiefe 5: 0,635 gegen 0,553 und 0,521 gegen 0,452"
+    },
+    {
+     "stueck": 10,
+     "datei": "tests/test_claims.py",
+     "text": "0,521 (0,434 bis 0,687)"
+    },
+    {
+     "stueck": 10,
+     "datei": "tests/test_claims.py",
+     "text": "0,452 (0,403 bis 0,510)"
+    }
+   ]
+  },
+  {
+   "id": "G1",
+   "gruppe": "weitere",
+   "gezaehlt": false,
+   "stueck": 3,
+   "titel": "Gang mit Stichgängen (billiger Fehler), Tabelle, Rutschen 5 %",
+   "datenlage": {
+    "streuen": true,
+    "abfragen": true,
+    "trifft_demos": true
+   },
+   "mengen": [
+    "eine"
+   ],
+   "einheit": "Regret im Mittel über 40 Seeds, Runden 0, 1, 2, 5, 10",
+   "text": {
+    "urteil": "DAgger 1,88 → 1,82 → 1,77 → 1,62 → 1,45, Verhaltensklonen 1,88 → 1,81 → 1,79 → 1,60 → 1,38: gleichauf; kein Ausfall"
+   },
+   "hinweis": "Nicht gezählt: Der Gang gehört nicht zu den Kernen dieser Demo, und die Quelle nennt für Verhaltensklonen mit einem Lauf keine eigene Zahl je Menge.",
+   "zitate": [
+    {
+     "stueck": 3,
+     "datei": "README.md",
+     "text": "DAgger 1,88 → 1,82 → 1,77 → 1,62 → 1,45, Verhaltensklonen 1,88 → 1,81 → 1,79 → 1,60 → 1,38: gleichauf. Kein Ausfall in keiner Runde und keiner der drei Mengen"
+    }
+   ]
+  },
+  {
+   "id": "H1",
+   "gruppe": "weitere",
+   "gezaehlt": false,
+   "stueck": 5,
+   "titel": "Hinweis „letzte Aktion“, Tabelle, Rutschen 10 %",
+   "datenlage": {
+    "streuen": true,
+    "abfragen": true,
+    "trifft_demos": true,
+    "hinweis": true
+   },
+   "mengen": [
+    "40 Labyrinthe, N = 1, 3, 8, 21, 55"
+   ],
+   "einheit": "Regret im Mittel",
+   "text": {
+    "urteil": "ohne Hinweis 11,16 → 5,08 → 3,00 → 1,22 → 0,35, mit Hinweis 26,74 → 13,91 → 8,26 → 3,28 → 0,83: schadet bei N = 1, 3, 8, 21, bei N = 55 kein klarer Effekt"
+   },
+   "hinweis": "Urteil nach der festen Regel der Quelle (Unterschied über 1,0 im Mittel und in mindestens 30 von 40 Labyrinthen).",
+   "zitate": [
+    {
+     "stueck": 5,
+     "datei": "README.md",
+     "text": "Regret ohne Hinweis 11,16 → 5,08 → 3,00 → 1,22 → 0,35, mit Hinweis 26,74 → 13,91 → 8,26 → 3,28 → 0,83"
+    },
+    {
+     "stueck": 5,
+     "datei": "README.md",
+     "text": "bei *N* = 55 „kein klarer Effekt“ (Unterschied 0,48)"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "gruppe": "weitere",
+   "gezaehlt": false,
+   "stueck": 5,
+   "titel": "Hinweis „Schrittzähler“, Tabelle, Rutschen 10 %",
+   "datenlage": {
+    "streuen": true,
+    "abfragen": true,
+    "trifft_demos": true,
+    "hinweis": true
+   },
+   "mengen": [
+    "40 Labyrinthe, N = 1, 3, 8, 21, 55"
+   ],
+   "einheit": "Regret im Mittel",
+   "text": {
+    "urteil": "mit Hinweis 61,16 → 50,54 → 35,34 → 21,10 → 10,42 (ohne Hinweis wie oben): schadet bei jedem der fünf N"
+   },
+   "hinweis": "Abhilfen (N = 3): DAgger nach zehn Runden 44,09, mehr Läufe (N = 55) 10,42, gegen 0,35 ohne Hinweis bei N = 55.",
+   "zitate": [
+    {
+     "stueck": 5,
+     "datei": "README.md",
+     "text": "mit Hinweis 61,16 → 50,54 → 35,34 → 21,10 → 10,42 (ohne Hinweis wie oben), in allen 40 Labyrinthen schlechter"
+    },
+    {
+     "stueck": 5,
+     "datei": "README.md",
+     "text": "DAgger senkt den Regret in zehn Runden nur von 61,16 auf 44,09"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "gruppe": "weitere",
+   "gezaehlt": false,
+   "stueck": 5,
+   "titel": "Hinweis, 1-NN (Gewicht 1) und flache Bäume, Rutschen 10 %",
+   "datenlage": {
+    "streuen": true,
+    "abfragen": true,
+    "trifft_demos": true,
+    "hinweis": true
+   },
+   "mengen": [
+    "40 Labyrinthe, N = 1, 3, 8, 21, 55"
+   ],
+   "einheit": "Regret im Mittel",
+   "text": {
+    "urteil": "1-NN: letzte Aktion kein klarer Effekt, Schrittzähler schadet bei allen fünf N; Bäume (Tiefe 3, 5, 8): kein klarer Effekt in allen gemessenen Fällen"
+   },
+   "hinweis": "Das Verdikt beim Schrittzähler hängt am Gewicht des Hinweises (Quelle, Zeile „Gewicht des Hinweises im 1-NN“).",
+   "zitate": [
+    {
+     "stueck": 5,
+     "datei": "README.md",
+     "text": "**Letzte Aktion: kein klarer Effekt**"
+    },
+    {
+     "stueck": 5,
+     "datei": "README.md",
+     "text": "**Schrittzähler: schadet** bei allen fünf *N*"
+    },
+    {
+     "stueck": 5,
+     "datei": "README.md",
+     "text": "**Kein klarer Effekt in allen gemessenen Fällen** (beide Hinweise, alle fünf *N*, Rutschen 10 %)"
+    }
+   ]
+  },
+  {
+   "id": "M1",
+   "gruppe": "weitere",
+   "gezaehlt": false,
+   "stueck": 7,
+   "titel": "Rückschluss auf das Ziel (Mindestrand, λ = 0,001) gegen Klonen der Tabelle, Rutschen 10 %",
+   "datenlage": {
+    "streuen": true,
+    "abfragen": false,
+    "trifft_demos": true,
+    "modell": true
+   },
+   "mengen": [
+    "40 Labyrinthe, N = 1, 3, 8, 21, 55"
+   ],
+   "einheit": "Regret im Mittel (Ausfälle)",
+   "text": {
+    "urteil": "Klonen 11,16 (38) / 5,08 (16) / 3,00 (3) / 1,22 (0) / 0,35 (0); Rückschluss 3,76 (6) / 0,72 (2) / 0,97 (4) / 0,58 (1) / 0,22 (0): besser, besser, besser, besser, gleichauf nach der Einstufung der Quelle"
+   },
+   "hinweis": "Kein fairer Wettkampf: Der Rückschluss rechnet mit den Übergangswahrscheinlichkeiten. Auf 40 neuen Labyrinthen (Zufalls-Seeds 200000 bis 200039) bestätigt (Quelle: Gegenprobe).",
+   "zitate": [
+    {
+     "stueck": 7,
+     "datei": "README.md",
+     "text": "**Klonen** 11,16 (38) / 5,08 (16) / 3,00 (3) / 1,22 (0) / 0,35 (0); **A Mind** 3,76 (6) / 0,72 (2) / 0,97 (4) / 0,58 (1) / 0,22 (0)"
+    },
+    {
+     "stueck": 7,
+     "datei": "README.md",
+     "text": "Einstufung: besser, besser, besser, besser, gleichauf"
+    }
+   ]
+  },
+  {
+   "id": "M2",
+   "gruppe": "weitere",
+   "gezaehlt": false,
+   "stueck": 8,
+   "titel": "Maximale Entropie (Merkmal „Schritt“, harte Politik) gegen Klonen der Tabelle, Rutschen 10 %",
+   "datenlage": {
+    "streuen": true,
+    "abfragen": false,
+    "trifft_demos": true,
+    "modell": true
+   },
+   "mengen": [
+    "40 Labyrinthe, N = 1, 5, 21"
+   ],
+   "einheit": "Regret im Mittel (Ausfälle)",
+   "text": {
+    "urteil": "Klonen 11,16 (38), 3,99 (9), 1,22 (0); „Schritt“ hart 0,05 (0) in allen drei; die weichen Politiken verschenken im Mittel über 5"
+   },
+   "hinweis": "Vorführender nimmt den kleinsten Index. Das Merkmal „Schritt“ passt zum Schrittteil der wahren Belohnung; nicht gemessen ist, wie weit der Vorteil an diesem passenden Merkmal und am Modell liegt.",
+   "zitate": [
+    {
+     "stueck": 8,
+     "datei": "README.md",
+     "text": "Klonen 11,16 (38), 3,99 (9), 1,22 (0), TV 0,236, 0,119, 0,047"
+    },
+    {
+     "stueck": 8,
+     "datei": "README.md",
+     "text": "**„Schritt“ hart** 0,05 (0) in allen drei"
+    }
+   ]
+  },
+  {
+   "id": "M3",
+   "gruppe": "weitere",
+   "gezaehlt": false,
+   "stueck": 9,
+   "titel": "Verteilungsabgleich (harte Politik) gegen Klonen der Tabelle, Rutschen 10 %",
+   "datenlage": {
+    "streuen": true,
+    "abfragen": false,
+    "trifft_demos": true,
+    "modell": true
+   },
+   "mengen": [
+    "40 Labyrinthe, N = 1, 2, 3, 5, 8, 13, 21, 34, 55"
+   ],
+   "einheit": "Regret im Mittel (Ausfälle)",
+   "text": {
+    "urteil": "Klonen 11,16 (38) → 5,98 (23) → 5,08 (16) → 3,99 (9) → 3,00 (3) → 1,91 → 1,22 → 0,68 → 0,35; hart 3,20 (3) → 1,51 (1) → 1,01 (1) → 0,91 → 0,64 → 0,36 → 0,25 → 0,15 → 0,11; hart liegt in allen 27 Zellen (3 Rutschwerte × 9 N) im Mittel unter dem Klonen"
+   },
+   "hinweis": "Kein fairer Wettkampf: Die Politik-Iteration im Inneren kennt das Übergangsmodell. Eigene Vereinfachung, nicht GAIL.",
+   "zitate": [
+    {
+     "stueck": 9,
+     "datei": "README.md",
+     "text": "Verhaltensklonen 11,16 (38) → 5,98 (23) → 5,08 (16) → 3,99 (9) → 3,00 (3) → 1,91 → 1,22 → 0,68 → 0,35"
+    },
+    {
+     "stueck": 9,
+     "datei": "README.md",
+     "text": "hart 3,20 (3) → 1,51 (1) → 1,01 (1) → 0,91 → 0,64 → 0,36 → 0,25 → 0,15 → 0,11"
+    },
+    {
+     "stueck": 9,
+     "datei": "README.md",
+     "text": "**Hart liegt in allen 27 Zellen (3 Rutschwerte × 9 N) im Mittel unter Verhaltensklonen.**"
+    }
+   ]
+  }
+ ]
+}
